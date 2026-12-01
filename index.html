@@ -86,5 +86,26 @@
       <p>Salesforce, Apex and AgentExchange are trademarks of Salesforce, Inc. Zeralor Tech is not affiliated with or endorsed by Salesforce, Inc.</p>
     </div>
   </footer>
+
+  <!-- Chat de Salesforce (Embedded Messaging). Prueba conectada a un sandbox. -->
+  <script type="text/javascript">
+    function initEmbeddedMessaging() {
+      try {
+        embeddedservice_bootstrap.settings.language = 'es';
+
+        embeddedservice_bootstrap.init(
+          '00DVB00000BivDx',
+          'Chat_Web_Site',
+          'https://bazexpansion--inboundhnd.sandbox.my.site.com/ESWChatWebSite1795738275452',
+          {
+            scrt2URL: 'https://bazexpansion--inboundhnd.sandbox.my.salesforce-scrt.com'
+          }
+        );
+      } catch (err) {
+        console.error('Error loading Embedded Messaging: ', err);
+      }
+    }
+  </script>
+  <script type="text/javascript" src="https://bazexpansion--inboundhnd.sandbox.my.site.com/ESWChatWebSite1795738275452/assets/js/bootstrap.min.js" onload="initEmbeddedMessaging()"></script>
 </body>
 </html>
